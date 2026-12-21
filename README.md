@@ -96,6 +96,8 @@ Figure 1.11	System Logs page
 
 
 **Things that need to address**
+
+
 In the eyes of the user, the system works well in its planned functions. Users can see the available Wi-Fi networks, see those networks as either safe or suspicious, and see the detected attacks that are blocked by the system. Its testing results prove that the system can identify and react to predetermined network threats. Equally, on the administrative side, the system enables administrators to monitor, control, and analyze Wi-Fi entries and identified threats using the interface provided. These results suggest that the system objectives have been met at a superficial level.
 
 Nevertheless, there is a more technical analysis of the system that would demonstrate that it is only partially successful in meeting the intended goals when analyzed from the system design and developer perspective. Though the system works properly according to the predefined cases, the reliability and the accuracy of the system is limited by a number of limitations of the backend logic and design choices. Among those concerns is the appearance of false positives during threat detection when some networks have been tags as dangerous when they are not illegitimate. When this happens, the users cannot have these networks overridden or unblocked, and this aspect might have adverse effects on usability and user confidence to the system.
