@@ -1,0 +1,16 @@
+{
+  "name": "fyp-project",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0"
+  },
+  "scripts": {
+    "start": "concurrently \"npm run start-frontend\" \"npm run start-backend\"",
+    "start-frontend": "cd frontend && npm start",
+    "start-backend": "cd backend && venv\\Scripts\\activate && set FLASK_APP=app.py && set FLASK_ENV=development && flask run --host=0.0.0.0"
+    
+
+  }
+}
