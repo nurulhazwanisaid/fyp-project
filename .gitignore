@@ -1,0 +1,37 @@
+
+# Node.js dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# Firebase credentials
+firebase/*adminsdk*.json
+firebase/*service-account*.json
+
+# VAPID private keys
+backend/vapid_keys.py
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Exclude unnecessary datasets
+backend/dataset/deauth_train.csv
+backend/dataset/deauth_test.csv
+backend/dataset/rogue_ap_train.csv
+backend/dataset/rogue_ap_test.csv
+backend/dataset/website_spoofing_train.csv
+backend/dataset/website_spoofing_test.csv
+
+# Keep live capture datasets
+!backend/dataset/live_capture_ssid.csv
+!backend/dataset/live_capture_ssid_clean.csv

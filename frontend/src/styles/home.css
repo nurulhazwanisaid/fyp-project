@@ -1,0 +1,157 @@
+/* General Page Styling */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f7fb;
+  color: #111;
+}
+
+.no-underline {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+/* Button */
+.signup-btn {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.signup-btn:hover {
+  background-color: #0b5ed7;
+}
+
+/* Hero Section */
+.hero {
+  padding: 60px;
+  text-align: left;
+}
+
+.hero h1 {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.hero-subtext {
+  margin-top: 10px;
+  color: #333;
+  font-size: 16px;
+}
+
+/* Card Section */
+.card-section {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  margin-top: 50px;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* Card Styling */
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 400px;
+  text-align: left;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.card-icon {
+  font-size: 40px;
+}
+
+.card h3 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.card ul {
+  margin: 5px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+}
+
+.card-desc {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.card-btn {
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease-in;
+  display: block;
+}
+
+.card-btn:hover {
+  background-color: #0b5ed7;
+}
+
+/* Gradient Cards */
+.pink-card {
+  background: linear-gradient(to bottom, #f8c0f8, #fff);
+}
+
+.green-card {
+  background: linear-gradient(to bottom, #9affce, #fff);
+}
+
+.red-card {
+  background: linear-gradient(to bottom, #ff6464, #fff);
+}
+
+.yellow-card {
+  background: linear-gradient(to bottom, #fff47c, #fff);
+}
+
+.icon-wrapper {
+  width: 96px;
+  height: 96px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 12px rgba(13, 27, 55, 0.06);
+}
+
+.icon-img {
+  max-width: 72%;
+  max-height: 72%;
+  object-fit: contain;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar {
+    padding: 20px;
+  }
+}

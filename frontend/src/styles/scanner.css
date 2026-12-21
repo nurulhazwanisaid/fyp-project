@@ -1,0 +1,95 @@
+/* Center the scanner */
+.scanner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: radial-gradient(circle at center, #a2dbff, #f7f7fb);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* Radar circle */
+.radar {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 183, 255, 0.15) 0%, #f7f7fb 70%);
+  border: 2px solid #0d6efd;
+  box-shadow: 0 0 20px #0d6efd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+/* Scan button */
+.scan-button {
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px #73A7FF;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.scan-button:hover {
+  transform: scale(1.05);
+  background-color: #73A7FF;
+}
+
+/* Radar active animation */
+.radar.active {
+  animation: pulse 2s infinite;
+}
+
+/* Rotating line for radar scanning */
+.scanner-line {
+  position: absolute;
+  width: 50%;
+  height: 2px;
+  background: #0052DB;
+  top: 50%;
+  left: 50%;
+  transform-origin: left center;
+  animation: rotate 2s linear infinite;
+  border-radius: 2px;
+}
+
+/* Scanning text */
+.scanning-text {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #0052DB;
+  letter-spacing: 1px;
+}
+
+/* Radar pulse effect */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 15px rgba(0, 38, 255, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 166, 255, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 15px rgba(0, 208, 255, 0.3);
+  }
+}
+
+/* Rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

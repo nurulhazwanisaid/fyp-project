@@ -1,0 +1,7 @@
+{
+  "total_rows": 6268186,
+  "total_deauth": 1166331,
+  "total_disassoc": 438,
+  "verdict": "dangerous",
+  "reasons": "deauth=1166331;disassoc=438"
+}

@@ -1,0 +1,5 @@
+ssid,count_bssids,bssids_sample,avg_rssi,verdict,reasons
+70mai_A510_c9f5,1,44:27:f3:ee:c9:f5,-82.16216216216216,safe,
+OPPO A77 5G,1,ea:6d:81:3c:06:f1,-33.094269870609985,safe,
+UTMWiFi,7,"30:87:d9:38:85:28,30:87:d9:38:ac:c8,30:87:d9:37:e7:68,f0:3e:90:37:f4:e8,30:87:d9:38:71:a8",-84.82055137844611,dangerous,multiple_bssids_same_ssid
+nan,6,"74:3e:2b:41:e2:48,74:3e:2b:41:e1:38,f0:3e:90:77:f4:e8,30:87:d9:78:71:a8,30:87:d9:77:e7:68",-84.63546025104603,dangerous,multiple_bssids_same_ssid

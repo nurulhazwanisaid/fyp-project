@@ -1,0 +1,7 @@
+source_file,total_rows,deauth_count,disassoc_count,avg_rssi,labels_present,verdict,reasons
+deauth_test.csv,325294,68305,38,-46.08582082669831,"0,1",dangerous,deauth=68305;disassoc=38
+deauth_train.csv,1301175,273475,191,-46.03294022710243,"0,1",dangerous,deauth=273475;disassoc=191
+rogue_ap_test.csv,394630,66654,31,-47.441225958492765,"0,1",dangerous,deauth=66654;disassoc=31
+rogue_ap_train.csv,1578520,266902,156,-47.47223601854902,"0,1",dangerous,deauth=266902;disassoc=156
+website_spoofing_test.csv,533714,98170,7,-46.62985606523344,"0,1",dangerous,deauth=98170;disassoc=7
+website_spoofing_train.csv,2134853,392825,15,-46.6787680463245,"0,1",dangerous,deauth=392825;disassoc=15

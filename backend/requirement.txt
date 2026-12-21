@@ -1,0 +1,8 @@
+flask 
+flask-sock 
+flask-cors
+scapy
+pywebpush
+cryptography
+pandas
+firebase-admin

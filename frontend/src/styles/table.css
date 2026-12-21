@@ -1,0 +1,125 @@
+/* General Page/Container Styling */
+.scan-result-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.header-section h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    max-width: 1250px;
+    margin: 30px auto 5px auto; 
+}
+
+.header-section p {
+    font-size: 14px;
+    color: #666;
+    margin: 10px auto 25px auto;
+    max-width: 1250px;
+    
+}
+
+/* Filter Bar Styling */
+.filter-bar {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.filter-button {
+    background: none;
+    border: none;
+    color: #555;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    padding: 0 10px;
+}
+
+.filter-icon::before {
+    content: "▼";
+    font-size: 10px;
+    margin-right: 5px;
+}
+
+/* Table Styling */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* Table Header (The bright blue row) */
+.data-table thead tr {
+    background-color: #007bff; /* Bright Blue */
+    color: #ffffff;
+}
+
+.data-table th, .data-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.data-table th {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Alternating Row Colors (Stripes) */
+.data-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Row Hover Effect */
+.data-table tbody tr:hover {
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+
+
+/* Status Badge Styling */
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+    text-align: center;
+    min-width: 60px;
+    color: #ffffff; /* White text for all badges */
+}
+
+/* Status: safe (Green) */
+.status-badge.safe {
+    background-color: #28a745; /* Green */
+    border-radius: 20px;
+}
+
+/* Status: dangerous (Red) */
+.status-badge.dangerous {
+    background-color: #dc3545; /* Red */
+    border-radius: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-section h1 {
+   margin: 25px 0 25px 20px; 
+  }
+   .header-section p {
+   margin: 25px 0 25px 20px; 
+  }
+}
