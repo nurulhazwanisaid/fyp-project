@@ -17,9 +17,11 @@ To address these risks, this project focuses on developing a security monitoring
 
 
 **User Manual**
+
 For User
 
  <img width="922" height="421" alt="image" src="https://github.com/user-attachments/assets/ad22a3f2-91c3-461c-b8ab-723e5eb0c9d0" />
+
 Figure 1.1	Login page
 
 1.	User and Admin need to create an account first. There are two options: either create using email or use Google Sign Up.
@@ -27,25 +29,33 @@ Figure 1.1	Login page
 2.	After the user or admin create account, log in to the account with email and password or use Google Sign In. 
 
 
+
 <img width="918" height="381" alt="image" src="https://github.com/user-attachments/assets/0bd0acda-c632-4e90-adf0-90bb0aa194ae" />
+
 Figure 1.2	Services page
 
 3.	After the user logs in, the first page that would display is the Services page. Within this page, there are three main functions to choose from: Wi-Fi Scanner, MAC/IP Address Blocker, and Verified Wi-Fi List.
 
 
- <img width="918" height="369" alt="image" src="https://github.com/user-attachments/assets/0eb2461c-ab5d-41d9-8194-37e67feff5b4" />
+
+<img width="918" height="369" alt="image" src="https://github.com/user-attachments/assets/0eb2461c-ab5d-41d9-8194-37e67feff5b4" />
+
 Figure 1.3	Scanner page
 
 4.	If users choose Wi-Fi Scanner, the system will redirect users to the Scanner page. Users just need to click on the Scan Now button to start the scanning process. The process took about 10 seconds to scan the nearby networks. 
 
 
+
 <img width="918" height="383" alt="image" src="https://github.com/user-attachments/assets/fa6477c1-e5f0-4adc-aa5e-4caf7f14bb6b" />
+
 Figure 1.4	Scan Result page
 
 5.	After the scan process is completed, the Scan Result page will automatically display.
 
 
+
 <img width="918" height="381" alt="image" src="https://github.com/user-attachments/assets/d9629f3c-6e32-4119-a845-5a9d30405a83" />
+
 Figure 1.5	Official Wi-Fi Directory page
 
 6.	If user chooses Verified Wi-Fi List, the system will redirect users to the Official Wi-Fi Directory. This page will show a list of verified public networks that have been detected by the system. 
@@ -53,12 +63,14 @@ Figure 1.5	Official Wi-Fi Directory page
 
 
 <img width="918" height="379" alt="image" src="https://github.com/user-attachments/assets/aac3dd98-df26-48ca-8685-9a343d47a473" />
+
 Figure 1.6	Blocked Devices Registry page
 
 7.	If user chooses MAC/IP Blocker, the system will redirect to the Blocked Devices Registry page. Within this page, the user can block any suspicious Wi-Fi network from attacking their devices.
 
 
 <img width="918" height="380" alt="image" src="https://github.com/user-attachments/assets/fc084c7c-aef2-4bc6-8cd1-6421ab271805" />
+
 Figure 1.7	Threat Logs page
 
 8.	The Threat Logs page can be found at the Logs tab on the navbar. This page shows a list of possible detected threats. User can click on th Review button, then it will redirect users back to Blocked Devices registry.
@@ -70,12 +82,15 @@ For Admin
 
 
 <img width="895" height="375" alt="image" src="https://github.com/user-attachments/assets/921eb614-1325-4d4c-b476-f0c88d841249" />
+
 Figure 1.8	Admin Dashboard
 
 1.	After the admin logs in, they will be redirected to the dashboard first. Here, they can view several pieces of information regarding the system.
 
 
+
 <img width="895" height="374" alt="image" src="https://github.com/user-attachments/assets/05de6f4b-8365-4a76-addd-885b1ef9194b" />
+
 Figure 1.9	Wi-Fi Management Page
 
 2.	When the admin clicks on the “MANAGE” tab, it will redirect them to the Wi-Fi Management page. Within this page, the admin can verify the Wi-Fi entries that were detected from users' devices by clicking on the buttons on the action column.
@@ -83,12 +98,15 @@ Figure 1.9	Wi-Fi Management Page
  
 
 <img width="895" height="363" alt="image" src="https://github.com/user-attachments/assets/aab6968b-cbb3-4638-9ce3-198db83bbeae" />
+
 Figure 1.10	Threat Analysis page
 
 3.	When the admin clicks on the “ANALYSIS” tab, it will redirect them to the Threat Analysis page. Within this page, the admin can analyze the threats detected from the users’ devices. To review and evaluate the threats, the admin can simply click on the dropdown options in the action column to classify them as false positives or vice versa.
  
 
+
 <img width="895" height="356" alt="image" src="https://github.com/user-attachments/assets/0c5382b6-f382-42af-a590-14b2b2e0ee10" />
+
 Figure 1.11	System Logs page
 
 
